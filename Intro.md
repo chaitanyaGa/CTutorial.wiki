@@ -48,6 +48,6 @@ Introduction to Programming
 * –Socket and Network programming
 * –Project
 * -Logic Development
-* - Reading others code.
+* Reading other Developers Source Code code.
 
 
