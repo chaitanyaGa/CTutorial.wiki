@@ -51,7 +51,6 @@ Introduction to Programming
 * –Graphics
 * –Socket and Network programming
 * –Project
+*  Preprocessing -> Compilation -> linking -> loading 
 * -Logic Development
 * Reading other Developers Source Code code.
-
-
