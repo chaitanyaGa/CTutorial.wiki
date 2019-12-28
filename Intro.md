@@ -22,32 +22,32 @@ C Programming Syllabus:
 
 Introduction to Programming
 
-–Fundamentals in C
-–Operators and Expressions
-–Data types
-–Input-Output Library Functions
-–Control statements
-–Function
-–Storage class
-–Pointer
-–Pointer and Function
-–Array
-–Pointer and array
-–Array and function
-–Dynamic memory allocation
-–String
-–String and function
-–Command line arguments
-–Preprocessor
-–Structure
-–Structure and function
-–File Handling
-–ODBC Programming
-–Process and threads
-–Graphics
-–Socket and Network programming
-–Project
--Logic Development
-- Reading others code.
+* –Fundamentals in C
+* –Operators and Expressions
+* –Data types
+* –Input-Output Library Functions
+* –Control statements
+* –Function
+* –Storage class
+* –Pointer
+* –Pointer and Function
+* –Array
+* –Pointer and array
+* –Array and function
+* –Dynamic memory allocation
+* –String
+* –String and function
+* –Command line arguments
+* –Preprocessor
+* –Structure
+* –Structure and function
+* –File Handling
+* –ODBC Programming
+* –Process and threads
+* –Graphics
+* –Socket and Network programming
+* –Project
+* -Logic Development
+* - Reading others code.
 
 
